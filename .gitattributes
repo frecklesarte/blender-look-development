@@ -1,0 +1,19 @@
+# Start of git attributes
+
+# blender
+*.blend
+# 3d data
+*.obj
+*.fbx
+*.gltf
+*.glb
+*.usd
+*.usda
+*.usdc
+*.usdz
+# media extensions
+*.exr
+*.png
+*.jpg
+*.tiff
+*.svg
