@@ -1,0 +1,7 @@
+# start of git ignore
+
+# blender files
+*.blend1
+
+# vim
+*.swp
